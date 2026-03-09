@@ -1,5 +1,3 @@
-# Authentication
-
 ## First Launch
 
 On the very first launch, you will be presented with a **Login screen** containing three fields:
