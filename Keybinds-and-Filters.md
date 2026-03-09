@@ -1,10 +1,10 @@
-## Keybinds and Filters
+## Filters
 
 All keybinds listed here are the **defaults**. Every one of them can be remapped in your `~/.config/subtui/config.toml`. See the [Remapping Keybinds](#remapping-keybinds) section below.
 
 > **Tip:** Press `?` inside SubTUI at any time to view your current keybinds (including any custom remappings).
 
-## Global Navigation
+### Global Navigation
 
 | Key                 	| Action                                                 	| TOML Key                           	|
 |---------------------	|--------------------------------------------------------	|------------------------------------	|
@@ -15,7 +15,7 @@ All keybinds listed here are the **defaults**. Every one of them can be remapped
 | `q`                 	| Quit (except when in search or login)                  	| `keybinds.global.quit`             	|
 | `Ctrl+c`            	| Force quit                                             	| `keybinds.global.hard_quit`        	|
 
-## List Navigation
+### List Navigation
 
 | Key          	| Action                                	| TOML Key                             	|
 |--------------	|---------------------------------------	|--------------------------------------	|
@@ -26,7 +26,7 @@ All keybinds listed here are the **defaults**. Every one of them can be remapped
 | `Enter`      	| Play selection / Open album or artist 	| `keybinds.navigation.select`         	|
 | `Alt+Enter`  	| Play album or playlist shuffled       	| `keybinds.navigation.play_shuffeled` 	|
 
-## Search
+### Search
 
 | Key      	| Action                                                 	| TOML Key                       	|
 |----------	|--------------------------------------------------------	|--------------------------------	|
@@ -34,7 +34,7 @@ All keybinds listed here are the **defaults**. Every one of them can be remapped
 | `Ctrl+n` 	| Cycle search filter forward (Songs → Albums → Artists) 	| `keybinds.search.filter_next`  	|
 | `Ctrl+b` 	| Cycle search filter backward                           	| `keybinds.search.filter_prev`  	|
 
-## Library & Playlists
+### Library & Playlists
 
 | Key  	| Action                              	| TOML Key                           	|
 |------	|-------------------------------------	|------------------------------------	|
@@ -45,7 +45,7 @@ All keybinds listed here are the **defaults**. Every one of them can be remapped
 
 > **Limitation:** The two-stroke `g`-prefixed keybinds (`gg`, `ga`, `gr`) are currently hardcoded and cannot be changed via `config.toml`.
 
-## Media Controls
+### Media Controls
 
 | Key       	| Action                                      	| TOML Key                     	|
 |-----------	|---------------------------------------------	|------------------------------	|
@@ -60,7 +60,7 @@ All keybinds listed here are the **defaults**. Every one of them can be remapped
 | `v`       	| Volume up (+5%)                             	| `keybinds.media.volume_up`   	|
 | `V`       	| Volume down (-5%)                           	| `keybinds.media.volume_down` 	|
 
-## Queue Management
+### Queue Management
 
 | Key 	| Action                          	| TOML Key                           	|
 |-----	|---------------------------------	|------------------------------------	|
@@ -72,14 +72,14 @@ All keybinds listed here are the **defaults**. Every one of them can be remapped
 | `K` 	| Move song up in queue           	| `keybinds.queue.move_up`           	|
 | `J` 	| Move song down in queue         	| `keybinds.queue.move_down`         	|
 
-## Favorites (Starred)
+### Favorites (Starred)
 
 | Key 	| Action                            	| TOML Key                             	|
 |-----	|-----------------------------------	|--------------------------------------	|
 | `f` 	| Toggle star/favorite on selection 	| `keybinds.favorites.toggle_favorite` 	|
 | `F` 	| Open starred/liked songs          	| `keybinds.favorites.view_favorites`  	|
 
-## Other
+### Other
 
 | Key      	| Action                                    	| TOML Key                              	|
 |----------	|-------------------------------------------	|---------------------------------------	|
@@ -117,7 +117,7 @@ up   = ['k', 'up', 'ctrl+p']    # adds ctrl+p alongside defaults
 down = ['j', 'down', 'ctrl+n']
 ```
 
-## Local Filters
+## Filters
 
 The `[filters]` section in `config.toml` lets you **exclude songs from your library** based on various criteria. Filters are applied locally — they hide matching songs from view without affecting your server data.
 
