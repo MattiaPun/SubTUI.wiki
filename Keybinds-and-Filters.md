@@ -1,4 +1,4 @@
-## Filters
+## Keybinds
 
 All keybinds listed here are the **defaults**. Every one of them can be remapped in your `~/.config/subtui/config.toml`. See the [Remapping Keybinds](#remapping-keybinds) section below.
 
