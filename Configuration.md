@@ -31,9 +31,9 @@ Each color is specified as a two-element array of hex codes: the first value is 
 | `special`           	| [string, string] 	| `['#43BF6D', '#73F59F']`   	| Progress bar, accent highlights         	|
 | `filtered`          	| [string, string] 	| `['#A9A9A9', '#555555']`   	| Filtered/dimmed content                 	|
 
-## Song Columns
+## Columns
 
-Control which columns are visible in the song list. Set any column to `true` to show it or `false` to hide it.
+Control which columns are visible in the main viewlist. Set any column to `true` to show it or `false` to hide it.
 
 | Column         	| Default 	| Description                               	|
 |----------------	|---------	|-------------------------------------------	|
