@@ -33,19 +33,7 @@ Each color is specified as a two-element array of hex codes: the first value is 
 
 ## Columns
 
-Control which columns are visible in the main viewlist. Set any column to `true` to show it or `false` to hide it.
-
-| Column         	| Default 	| Description                               	|
-|----------------	|---------	|-------------------------------------------	|
-| `track_number` 	| `false` 	| Track number within the album             	|
-| `title`        	| `true`  	| Song title                                	|
-| `artist`       	| `true`  	| Artist name                               	|
-| `album`        	| `true`  	| Album name                                	|
-| `year`         	| `false` 	| Release year                              	|
-| `genre`        	| `false` 	| Genre tag                                 	|
-| `rating`       	| `false` 	| User rating (1-5)                         	|
-| `play_count`   	| `false` 	| Number of times the track has been played 	|
-| `duration`     	| `true`  	| Track length                              	|
+Control which columns are visible in the main view. Set any column to `true` to show it or `false` to hide it. Columns can be specified separately for songs, albums and artists. 
 
 ## Keybinds
 
