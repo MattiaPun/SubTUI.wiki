@@ -1,6 +1,6 @@
 # Welcome to the SubTUI Wiki
 
-> This wiki is up to date as of **v2.9.2**.
+> This wiki is up to date as of **v2.11.0**.
 
 **SubTUI** is a lightweight, terminal-based music player client for Subsonic-compatible servers like [Navidrome](https://www.navidrome.org/), [Gonic](https://github.com/sentriz/gonic), and [Airsonic](https://airsonic.github.io/). Built with Go and the [Bubble Tea](https://github.com/charmbracelet/bubbletea) framework, it gives you a clean, fast, and highly customizable TUI to stream your music library.
 
