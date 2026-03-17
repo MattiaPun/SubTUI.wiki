@@ -47,18 +47,20 @@ All keybinds listed here are the **defaults**. Every one of them can be remapped
 
 ### Media Controls
 
-| Key       	| Action                                      	| TOML Key                     	|
-|-----------	|---------------------------------------------	|------------------------------	|
-| `p` / `P` 	| Toggle play/pause                           	| `keybinds.media.play_pause`  	|
-| `n`       	| Next song                                   	| `keybinds.media.next`        	|
-| `b`       	| Previous song                               	| `keybinds.media.prev`        	|
-| `S`       	| Shuffle queue (current song moves to first) 	| `keybinds.media.shuffle`     	|
-| `L`       	| Cycle loop mode (None → All → One)          	| `keybinds.media.loop`        	|
-| `w`       	| Restart current song                        	| `keybinds.media.restart`     	|
-| `,`       	| Rewind 10 seconds                           	| `keybinds.media.rewind`      	|
-| `;`       	| Forward 10 seconds                          	| `keybinds.media.forward`     	|
-| `v`       	| Volume up (+5%)                             	| `keybinds.media.volume_up`   	|
-| `V`       	| Volume down (-5%)                           	| `keybinds.media.volume_down` 	|
+
+| Key       	| Action                                      	| TOML Key                             	|
+|-----------	|---------------------------------------------	|--------------------------------------	|
+| `p` / `P` 	| Toggle play/pause                           	| `keybinds.media.play_pause`          	|
+| `n`       	| Next song                                   	| `keybinds.media.next`                	|
+| `b`       	| Previous song                               	| `keybinds.media.prev`                	|
+| `S`       	| Shuffle queue (current song moves to first) 	| `keybinds.media.shuffle`             	|
+| `L`       	| Cycle loop mode (None → All → One)          	| `keybinds.media.loop`                	|
+| `w`       	| Restart current song                        	| `keybinds.media.restart`             	|
+| `,`       	| Rewind 10 seconds                           	| `keybinds.media.rewind`              	|
+| `;`       	| Forward 10 seconds                          	| `keybinds.media.forward`             	|
+| `v`       	| Volume up (+5%)                             	| `keybinds.media.volume_up`           	|
+| `V`       	| Volume down (-5%)                           	| `keybinds.media.volume_down`         	|
+| `m` / `M` 	| Toggle media player                         	| `keybinds.media.toggle_media_player` 	|
 
 ### Queue Management
 
