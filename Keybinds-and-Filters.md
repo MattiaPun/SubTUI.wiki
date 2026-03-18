@@ -24,7 +24,7 @@ All keybinds listed here are the **defaults**. Every one of them can be remapped
 | `gg`         	| Move selection to top                 	| `keybinds.navigation.top`            	|
 | `G`          	| Move selection to bottom              	| `keybinds.navigation.bottom`         	|
 | `Enter`      	| Play selection / Open album or artist 	| `keybinds.navigation.select`         	|
-| `Alt+Enter`  	| Play album or playlist shuffled       	| `keybinds.navigation.play_shuffeled` 	|
+| `Alt+Enter`  	| Play album or playlist shuffled       	| `keybinds.navigation.play_shuffled` 	|
 
 ### Search
 
