@@ -1,6 +1,6 @@
 ## Keybinds
 
-All keybinds listed here are the **defaults**. Every one of them can be remapped in your `~/.config/subtui/config.toml`. See the [Remapping Keybinds](#remapping-keybinds) section below.
+All keybinds listed here are the **defaults**. Every one of them can be remapped in your `~/.config/subtui/config.toml` under their respective sections.
 
 > **Tip:** Press `?` inside SubTUI at any time to view your current keybinds (including any custom remappings).
 
@@ -17,14 +17,26 @@ All keybinds listed here are the **defaults**. Every one of them can be remapped
 
 ### List Navigation
 
-| Key          	| Action                                	| TOML Key                             	|
-|--------------	|---------------------------------------	|--------------------------------------	|
-| `j` / `Down` 	| Move selection down                   	| `keybinds.navigation.down`           	|
-| `k` / `Up`   	| Move selection up                     	| `keybinds.navigation.up`             	|
-| `gg`         	| Move selection to top                 	| `keybinds.navigation.top`            	|
-| `G`          	| Move selection to bottom              	| `keybinds.navigation.bottom`         	|
-| `Enter`      	| Play selection / Open album or artist 	| `keybinds.navigation.select`         	|
-| `Alt+Enter`  	| Play album or playlist shuffled       	| `keybinds.navigation.play_shuffled` 	|
+| Key          	| Action                                	| TOML Key                             	 |
+|--------------	|------------------------------------------	|--------------------------------------- |
+| `j` / `Down` 	| Move selection down                   	| `keybinds.navigation.down`           	 |
+| `k` / `Up`   	| Move selection up                     	| `keybinds.navigation.up`             	 |
+| `gg`         	| Move selection to top                 	| `keybinds.navigation.top`            	 |
+| `G`          	| Move selection to bottom              	| `keybinds.navigation.bottom`         	 |
+| `ctrl+u`      | Move selection half page up             	| `keybinds.navigation.go_half_page_up`  |
+| `ctrl+d`    	| Move selection half page down            	| `keybinds.navigation.go_half_page_down`|
+| `Enter`      	| Play selection / Open album or artist 	| `keybinds.navigation.select`         	 |
+| `Alt+Enter`  	| Play album or playlist shuffled       	| `keybinds.navigation.play_shuffled` 	 |
+| `x`  	        | Toggle multi selection                   	| `keybinds.navigation.toggle_selection` |
+
+#### Visual Multi-Select Mode
+
+SubTUI features a Vim-style visual selection mode, allowing you to highlight contiguous blocks of tracks to perform bulk actions (like moving multiple songs in the queue or adding an entire album to a playlist at once).
+
+* Press **`x`** to enter visual selection mode and set your anchor point.
+* Use your standard list navigation keys (e.g., `Up`/`Down`) to expand or shrink the highlighted block.
+* To perform an action on the block (e.g., Move Up/Down, Queue Last, Rate, Delete), simply press **the exact same keybind** you have configured for that action normally. The action will automatically apply to all highlighted tracks.
+* Press **`Esc`** or **`x`** again to cancel the selection.
 
 ### Search
 
@@ -40,13 +52,18 @@ All keybinds listed here are the **defaults**. Every one of them can be remapped
 |------	|-------------------------------------	|------------------------------------	|
 | `A`  	| Add selection to a playlist         	| `keybinds.library.add_to_playlist` 	|
 | `R`  	| Add/change rating on selection      	| `keybinds.library.add_rating`      	|
-| `ga` 	| Go to album of selected song        	| *not remappable*                   	|
-| `gr` 	| Go to artist of selected song/album 	| *not remappable*                   	|
+| `ga` 	| Go to album of selected song        	| `keybinds.library.go_to_album`        |
+| `gr` 	| Go to artist of selected song/album 	| `keybinds.library.go_to_artist`       |
+| `0`   | Rate 0 on selected song/album/artist  | `keybinds.library.rate_0`             |
+| `1`   | Rate 1 on selected song/album/artist  | `keybinds.library.rate_1`             |
+| `2`   | Rate 2 on selected song/album/artist  | `keybinds.library.rate_2`             |
+| `3`   | Rate 3 on selected song/album/artist  | `keybinds.library.rate_3`             |
+| `4`   | Rate 4 on selected song/album/artist  | `keybinds.library.rate_4`             |
+| `5`   | Rate 5 on selected song/album/artist  | `keybinds.library.rate_5`             |
 
 > **Limitation:** The two-stroke `g`-prefixed keybinds (`gg`, `ga`, `gr`) are currently hardcoded and cannot be changed via `config.toml`.
 
 ### Media Controls
-
 
 | Key       	| Action                                      	| TOML Key                             	|
 |-----------	|---------------------------------------------	|--------------------------------------	|
@@ -60,7 +77,7 @@ All keybinds listed here are the **defaults**. Every one of them can be remapped
 | `;`       	| Forward 10 seconds                          	| `keybinds.media.forward`             	|
 | `v`       	| Volume up (+5%)                             	| `keybinds.media.volume_up`           	|
 | `V`       	| Volume down (-5%)                           	| `keybinds.media.volume_down`         	|
-| `m` / `M` 	| Toggle media player                         	| `keybinds.media.toggle_media_player` 	|
+| `m`        	| Toggle media player                         	| `keybinds.media.toggle_media_player` 	|
 
 ### Queue Management
 

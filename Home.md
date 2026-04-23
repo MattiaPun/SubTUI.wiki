@@ -1,27 +1,29 @@
 # Welcome to the SubTUI Wiki
 
-> This wiki is up to date as of **v2.11.0**.
+> This wiki is up to date as of **v2.14.0**.
 
 **SubTUI** is a lightweight, terminal-based music player client for Subsonic-compatible servers like [Navidrome](https://www.navidrome.org/), [Gonic](https://github.com/sentriz/gonic), and [Airsonic](https://airsonic.github.io/). Built with Go and the [Bubble Tea](https://github.com/charmbracelet/bubbletea) framework, it gives you a clean, fast, and highly customizable TUI to stream your music library.
 
 ## Key Features
 
-* **Subsonic-compatible**: Connect and stream from any Subsonic-compatible server
-* **Format comaptiblity**: Uses `mpv` to support various audio codecs and reliable playback
-* **Fully Customizable**: Configure keybinds, color themes, and settings via a simple TOML file
-* **ReplayGain Support**: Built-in support for Track and Album volume normalization
-* **Scrobbling**: Automatically updates your play counts on your server and external services like Last.FM or ListenBrainz
-* **Gapless Playback**: Enjoy your favorite albums exactly as intented with smooth, uninterrupted transitions
-* **Discord Integrations**: Show of your listing to with built-in Discord Rich Presence
-- **Album Art** — Displays album art directly in the player footer.
+* **Subsonic-compatible**: Connect and stream from any Subsonic-compatible server.
+* **Format compatibility**: Uses `mpv` to support various audio codecs and reliable playback.
+* **Fully Customizable**: Configure keybinds, color themes, and settings via a simple TOML file.
+* **Vim-style Visual Multi-Select**: Seamlessly highlight contiguous blocks of tracks to perform bulk actions (move, queue, rate, etc.).
+* **Synced Lyrics**: Follow along with your favorite tracks using the dedicated music player and lyrics view.
+* **ReplayGain Support**: Built-in support for Track and Album volume normalization.
+* **Scrobbling**: Automatically updates your play counts on your server and external services like Last.FM or ListenBrainz.
+* **Gapless Playback**: Enjoy your favorite albums exactly as intended with smooth, uninterrupted transitions.
+* **Discord Integrations**: Show off your listening activity with built-in Discord Rich Presence.
+* **Album Art**: Displays album art directly in the player footer.
 
 ## Prerequisites
 
 SubTUI requires [mpv](https://mpv.io/) to be installed and available in your system `PATH`. You can verify your installation by running:
 
-```
+```bash
 mpv --version
-```
+````
 
 ## Installation
 
@@ -41,6 +43,6 @@ mpv --version
 
 There are several ways to contribute to SubTUI:
 
-- **Feature Requests** — Open an issue on [GitHub](https://github.com/MattiaPun/SubTUI/issues) to suggest new features or improvements.
-- **Code Contributions** — Fork the repo, create a branch, and submit a pull request. See [Contributing](Contributing) for development guidelines.
-- **Sponsor** — If you enjoy SubTUI, consider [sponsoring](https://github.com/sponsors/MattiaPun) the developer to support continued development.
+  - **Feature Requests** — Open an issue on [GitHub](https://github.com/MattiaPun/SubTUI/issues) to suggest new features or improvements.
+  - **Code Contributions** — Fork the repo, create a branch, and submit a pull request.
+  - **Sponsor** — If you enjoy SubTUI, consider [sponsoring](https://github.com/sponsors/MattiaPun).
